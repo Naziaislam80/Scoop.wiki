@@ -9,3 +9,5 @@ Welcome to the Scoop wiki!
 * [Sample State](https://github.com/Naziaislam80/Scoop/wiki/Sample-State)
 
 * [Frontend Routes](https://github.com/Naziaislam80/Scoop/wiki/Frontend-Routes)
+
+* [Backend Routes](https://github.com/Naziaislam80/Scoop/wiki/Backend-Routes)
