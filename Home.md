@@ -7,3 +7,5 @@ Welcome to the Scoop wiki!
 * [Schema](https://github.com/Naziaislam80/Scoop/wiki/schema)
 
 * [Sample State](https://github.com/Naziaislam80/Scoop/wiki/Sample-State)
+
+* [Frontend Routes](https://github.com/Naziaislam80/Scoop/wiki/Frontend-Routes)
