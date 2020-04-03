@@ -13,15 +13,10 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 
-## messages
-* GET /api/messages - returns messages
-* POST /api/messages - creates messages
-* PATCH /api/messages/:id - updates messages
-
 ## direct messages
-* GET /api/direct_messages - returns messages
-* POST /api/direct_messages - creates messages
-* PATCH /api/direct_messages/:id - updates messages
+* GET /api/direct_messages/messages - returns messages
+* POST /api/direct_messages/messages - creates messages
+* PATCH /api/direct_messages/:id/messages - updates messages
 
 ## channels
 * GET - /api/channels - returns channels
