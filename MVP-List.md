@@ -8,7 +8,7 @@ Scoop is a web app inspired by Slack. It is a messaging application that is desi
 * Users can't use certain features without logging in (messaging, creating channels)
 
 # **3. Be able to do a live chat  (04/03/2020, 2 days)**
-* Be able to do CRUD actions for messages 
+* Implement create, read, and update functionality for messages. 
 * Be able to read messages in real time 
 
 # **4. Create channels  (04/05/2020, 2 days)**
