@@ -10,9 +10,8 @@
 | email           | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
+* has_many :direct_messages,
+* has_many :channels,
 
 ## Messages
 | column name      | data type | details           |
@@ -24,9 +23,9 @@
 | message_id       | integer   | not null, indexed |
 | created_at       | datetime  | not null          |
 | updated_at       | datetime  | not null          |
-* index on user_id
-* index on message_id
-* index on messageable_type
+* belongs_to :User
+* belongs_to :Channel
+* has_many :direct_messages
 
 ## Direct Messages
 | column name | data type | details           |
@@ -36,8 +35,8 @@
 | user_id     | integer   | not null, indexed |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
-* index on user_id
-* index on message_id
+* belongs_to :Message,
+* belongs_to :User
 
 ## Channels
 | column name | data type | details           |
@@ -47,7 +46,9 @@
 | title       | string    | not null          |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
-* index on user_id
+* belongs_to :User,
+* has_many :messages
+ 
 
 ## Channel-Subscribers 
 | column name | data type | details           |
@@ -57,5 +58,5 @@
 | channel_id  | integer   | not null, indexed |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
-* index on user_id
-* index on channel_id
+* belongs_to :User,
+* belongs_to :Channel
