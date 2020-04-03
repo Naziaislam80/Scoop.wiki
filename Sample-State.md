@@ -6,21 +6,21 @@
             id: 1,
             username: "LilNaz1",
             email: "naz@gmail.com",
-            message_ids: [1,2,3],
-            channel_ids: [1,2,3]
+            messageIds: [1,2,3],
+            channelIds: [1,2,3]
             };
         messages: {
             4: {
                 id: 4,
                 body: "This is a text",
                 userId: 1,
-                channel_id: 1
+                channelId: 1
             },
             5: {
                 id: 5,
                 body: "This is maybe not a text?",
                 userId: 2,
-                channel_id: 2
+                channelId: 2
             },
         },
         channels: {
