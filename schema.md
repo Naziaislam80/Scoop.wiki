@@ -33,16 +33,18 @@
 | user_id     | integer   | not null, indexed |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
-* belongs_to :Message,
 * belongs_to :User
+* has_many :Channels
 
 ## Channels
 | column name | data type | details           |
 |-------------|-----------|-------------------|
 | id          | integer   | not null          |
 | title       | string    | not null          |
+| channel_id  | integer   | not null, indexed |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
+* belongs_to :work_space
  
 
 ## Channel-Subscribers 
