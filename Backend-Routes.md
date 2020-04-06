@@ -13,12 +13,9 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 
-## direct messages
-* GET /api/direct_messages/messages - returns messages
-* POST /api/direct_messages/messages - creates messages
-* PATCH /api/direct_messages/:id/messages - updates messages
-
 ## channels
-* GET - /api/channels - returns channels
-* POST - /api/channels - creates channels
-* DELETE - /api/channels/:id - deletes channels
+GET - /api/channels/messages - returns messages in a channel
+POST - /api/channels/messages - creates messages in a channel
+POST - /api/channels/new - creates new channel
+GET - /api/channels/index - shows all channels the user is a part of
+DELETE - /api/channels/:id - deletes channels
