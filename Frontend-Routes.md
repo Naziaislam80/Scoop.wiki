@@ -14,7 +14,7 @@ The following routes, defined in App, will render components between NavBar and 
 * /signup
   * SessionForm
 * /channels
-  * ChannelComponent
+  * ChannelIndexComponent
 * /channels/:channelId
   * ChannelShowComponent
   * MessageIndexItem
