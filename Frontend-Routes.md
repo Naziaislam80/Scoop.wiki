@@ -13,8 +13,6 @@ The following routes, defined in App, will render components between NavBar and 
   * SessionForm
 * /signup
   * SessionForm
-* /direct_message/:messageId
-  * DirectMessageComponent
 * /channels/:channelId
   * ChannelComponent
 
