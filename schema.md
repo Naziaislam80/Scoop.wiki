@@ -10,7 +10,7 @@
 | email           | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
-* has_many :direct_messages,
+* has_many :work_spaces,
 * has_many :channels,
 
 ## Messages
@@ -18,20 +18,18 @@
 |------------------|-----------|-------------------|
 | id               | integer   | not null          |
 | user_id          | integer   | not null, indexed |
+| channel_id.      | integer   | not null, indexed |
 | body             | string    | not null          |
-| messageable_type | string    | not null, indexed |
-| message_id       | integer   | not null, indexed |
 | created_at       | datetime  | not null          |
 | updated_at       | datetime  | not null          |
 * belongs_to :User
 * belongs_to :Channel
-* has_many :direct_messages
 
-## Direct Messages
+
+## Work Spaces 
 | column name | data type | details           |
 |-------------|-----------|-------------------|
 | id          | integer   | not null          |
-| message_id  | integer   | not null, indexed |
 | user_id     | integer   | not null, indexed |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
