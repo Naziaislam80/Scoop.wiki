@@ -16,7 +16,7 @@
                 userId: 1,
                 channelId: 1
             },
-            5: {
+            10: {
                 id: 5,
                 body: "This is maybe not a text?",
                 userId: 2,
@@ -27,12 +27,14 @@
             1: {
                 id: 1,
                 title: "general",
-                userId: 1,
+                userIds: [1,2,3],
+                messageIds = [1, 2, 3, 4, 5, 6]
             },
             2: {
                 id: 2,
                 title: "party",
-                userId: 1,
+                userIds: [1,2,4,5]
+                messageIds = [10, 11, 12, 13, 14]
             },
         },
         ui: {
