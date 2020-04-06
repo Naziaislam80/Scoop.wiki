@@ -18,7 +18,7 @@
 |------------------|-----------|-------------------|
 | id               | integer   | not null          |
 | user_id          | integer   | not null, indexed |
-| channel_id.      | integer   | not null, indexed |
+| channel_id       | integer   | not null, indexed |
 | body             | string    | not null          |
 | created_at       | datetime  | not null          |
 | updated_at       | datetime  | not null          |
@@ -40,7 +40,6 @@
 | column name | data type | details           |
 |-------------|-----------|-------------------|
 | id          | integer   | not null          |
-| user_id     | integer   | not null, indexed |
 | title       | string    | not null          |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
