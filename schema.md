@@ -31,6 +31,7 @@
 |-------------|-----------|-------------------|
 | id          | integer   | not null          |
 | user_id     | integer   | not null, indexed |
+| name        | string    | not null          |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
 * belongs_to :User
@@ -41,7 +42,7 @@
 |-------------|-----------|-------------------|
 | id          | integer   | not null          |
 | title       | string    | not null          |
-| channel_id  | integer   | not null, indexed |
+| work_space_id  | integer   | not null, indexed |
 | created_at  | datetime  | not null          |
 | updated_at  | datetime  | not null          |
 * belongs_to :work_space
